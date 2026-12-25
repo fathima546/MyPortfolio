@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FATHIMANUZRA | Portfolio</title>
+
+  <!-- Google Fonts for clean, modern typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Link to our external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Decorative background gradient orbs -->
+  <div class="bg-orb orb-purple" aria-hidden="true"></div>
+  <div class="bg-orb orb-blue" aria-hidden="true"></div>
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Brand / Logo -->
+      <a href="#home" class="logo">
+        FATHIMA<span class="gradient-text">NUZRA</span>
+      </a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HOME / HERO SECTION ================= -->
+    <section id="home" class="hero section">
+      <div class="container hero-content">
+        <span class="badge fade-in">Welcome to my portfolio</span>
+        <h1 class="hero-title fade-in">
+          Hi, I'm <span class="gradient-text">FATHIMANUZRA</span>
+        </h1>
+        <p class="hero-subtitle fade-in">
+          IT Student &amp; Aspiring Web Developer
+        </p>
+        <p class="hero-description fade-in">
+          I'm a BTECH-IT student passionate about learning web technologies,
+          building clean and responsive websites, and growing my skills one
+          project at a time.
+        </p>
+        <div class="hero-buttons fade-in">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. ABOUT ME SECTION ================= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Introduction</span>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-card glass-card reveal">
+          <p>
+            Hello! I am <strong>FATHIMANUZRA</strong>, currently pursuing
+            <strong>BTECH-IT</strong>. As an IT student and aspiring web
+            developer, I enjoy exploring how modern websites are designed and
+            built from scratch.
+          </p>
+          <p>
+            <!-- Edit this placeholder paragraph with your own interests and goals -->
+            I am currently focused on strengthening my foundation in HTML, CSS,
+            and JavaScript, and I look forward to building meaningful digital
+            experiences and learning new technologies along the way.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. EDUCATION SECTION ================= -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+        </div>
+
+        <div class="timeline reveal">
+          <div class="timeline-item glass-card">
+            <div class="timeline-dot"></div>
+            <span class="timeline-date">Present (Edit Year, e.g., 2024 – 2028)</span>
+            <h3>Bachelor of Technology (BTECH) – Information Technology</h3>
+            <p class="timeline-place">Your College / University Name</p>
+            <p class="timeline-desc">
+              Studying core Information Technology subjects, programming
+              fundamentals, and web development concepts.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. SKILLS SECTION ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">What I'm Learning</span>
+          <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        </div>
+
+        <!-- Add or edit skill cards below -->
+        <div class="cards-grid">
+          <div class="skill-card glass-card reveal">
+            <div class="card-icon">🌐</div>
+            <h3>HTML5</h3>
+            <p>Creating clean, semantic, and accessible webpage structures.</p>
+            <span class="level-tag">Beginner</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="card-icon">🎨</div>
+            <h3>CSS3</h3>
+            <p>Styling layouts with Flexbox, Grid, gradients, and animations.</p>
+            <span class="level-tag">Beginner</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="card-icon">⚡</div>
+            <h3>JavaScript</h3>
+            <p>Adding interactivity, DOM manipulation, and smooth user flows.</p>
+            <span class="level-tag">Beginner</span>
+          </div>
+
+          <div class="skill-card glass-card reveal">
+            <div class="card-icon">💻</div>
+            <h3>Responsive Design</h3>
+            <p>Making websites look great on laptops, tablets, and mobile phones.</p>
+            <span class="level-tag">Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. PROJECTS SECTION ================= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Future Work</span>
+          <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+        </div>
+
+        <!-- Replace these placeholders as you build new projects -->
+        <div class="cards-grid projects-grid">
+          <article class="project-card glass-card reveal">
+            <span class="project-status">Completed</span>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              My first responsive portfolio website built with HTML, CSS, and
+              JavaScript featuring smooth scrolling and dark gradients.
+            </p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <span class="project-status coming-soon">Coming Soon</span>
+            <h3>Future Project 01</h3>
+            <p>
+              Placeholder for an upcoming web development project. Edit this
+              title and description when your project is ready!
+            </p>
+            <div class="tech-tags">
+              <span>HTML</span>
+              <span>CSS</span>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <span class="project-status coming-soon">Coming Soon</span>
+            <h3>Future Project 02</h3>
+            <p>
+              Placeholder for another exciting project—such as a to-do app,
+              calculator, or landing page.
+            </p>
+            <div class="tech-tags">
+              <span>JavaScript</span>
+              <span>UI Design</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CONTACT SECTION ================= -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Contact Details & Social Placeholders -->
+          <div class="contact-info glass-card reveal">
+            <h3>Get in Touch</h3>
+            <p>
+              Feel free to reach out for collaborations, learning opportunities,
+              or just to say hello!
+            </p>
+
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
+              <!-- Replace with your real email address -->
+              <a href="mailto:your.email@example.com" class="contact-value">
+                your.email@example.com
+              </a>
+            </div>
+
+            <div class="social-links">
+              <!-- Replace '#' with your actual profile URLs -->
+              <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                GitHub
+              </a>
+              <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+              <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                Instagram
+              </a>
+            </div>
+          </div>
+
+          <!-- Simple Interactive Contact Form -->
+          <form class="contact-form glass-card reveal" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                placeholder="Write your message..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">
+              Send Message
+            </button>
+            <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        &copy; <span id="year"></span> FATHIMANUZRA. Built with HTML, CSS &amp; JavaScript.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Link to our external JavaScript file -->
+  <script src="script.js"></script>
+</body>
+</html>
